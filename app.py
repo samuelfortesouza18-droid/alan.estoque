@@ -228,4 +228,5 @@ input, select, button { background:#111; color:white; border:1px solid #444; pad
 """
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=10000)
+    app.run(debug=True)
+
